@@ -1,0 +1,53 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore TCS NQT question papers, coding practice, aptitude, and interview questions in one study library.">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>NQT Study Hub | TCS NQT Practice</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="library.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">N<span>.</span></span><span>NQT Study Hub</span></a>
+    <span class="top-context">Placement preparation</span>
+    <a class="source-link" href="https://github.com/Arjunpolen/TCS-NQT-PYQ-QUESTIONS" target="_blank" rel="noopener">Source on GitHub</a>
+  </header>
+  <div class="layout">
+    <aside class="sidebar">
+      <nav aria-label="Study navigation">
+        <p class="nav-label">WORKSPACE</p>
+        <a href="#home" data-nav="home"><span aria-hidden="true">⌂</span> Overview</a>
+        <a href="#papers" data-nav="papers"><span aria-hidden="true">▤</span> Question Papers</a>
+        <a href="#coding" data-nav="coding"><span aria-hidden="true">‹/›</span> Coding Practice</a>
+        <a href="#aptitude" data-nav="aptitude"><span aria-hidden="true">⊞</span> Aptitude &amp; CS</a>
+        <a href="#interview" data-nav="interview"><span aria-hidden="true">◌</span> HR Interview</a>
+        <p class="nav-label second">MY STUDY SPACE</p>
+        <a href="#saved" data-nav="saved"><span aria-hidden="true">☆</span> Saved Questions <small id="saved-count" hidden></small></a>
+        <a href="#about" data-nav="about"><span aria-hidden="true">ⓘ</span> About Me</a>
+      </nav>
+      <div class="sidebar-foot">
+        <span class="sidebar-caption">MY PRACTICE</span>
+        <div id="sidebar-progress">0 questions practiced</div>
+        <p>Progress is saved on this browser.</p>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <form class="search" id="search-form" role="search">
+        <label class="sr-only" for="search-input">Search the question library</label>
+        <span class="magnifier" aria-hidden="true"></span>
+        <input id="search-input" name="q" type="search" autocomplete="off" placeholder="Search questions, topics, or papers">
+        <kbd aria-hidden="true">/</kbd>
+      </form>
+      <div id="view"></div>
+      <footer class="footer"><span>Community study material for TCS NQT</span><a href="#document/repository">About the repository</a></footer>
+      <noscript><p>This study library uses JavaScript. You can also browse all files on <a href="https://github.com/Arjunpolen/TCS-NQT-PYQ-QUESTIONS">GitHub</a>.</p></noscript>
+    </main>
+  </div>
+  <div id="notice" class="sr-only" role="status"></div>
+</body>
+</html>
